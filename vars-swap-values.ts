@@ -1,4 +1,4 @@
-// Two vars a = 10 and b = 20; create a code to replace vars positions;
+// Two vars a = 10 and b = 20; create a code to swap vars values;
 // after that console.log in a and b vars;
 
 let c: number = 0;
